@@ -32,13 +32,13 @@
 <p>To launch atom editor, just type:
 <p>`atom`
 You may also consider to install below packages via 'Packages -> Settings View -> Install Packages/Themes
-- atom-beautify
-- angularjs 
+a) atom-beautify
+b) angularjs 
 9. Display git branch in terminal
 <p>`vi ~/.bashrc`<br/>
 uncomment this:
 <p>`#force_color_prompt=yes`
-add this to the bottom:
+<p>add this to the bottom:
 <p>`parse_git_branch() {
  git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/(\1)/'
 }
