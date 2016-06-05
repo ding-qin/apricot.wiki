@@ -5,19 +5,32 @@
 <p>`sudo apt-get update`<br/>
 `sudo apt-get install open-vm-tools open-vm-tools-desktop`
 <p>And then restart the VM after installation.
-4. Install Node.js
+4. Install tools
 <p>`curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -`<br/>
 `sudo apt-get install -y nodejs`<br/>
 `sudo npm install --global npm@latest`<br/>
-`sudo npm install --global yo bower grunt-cli`
-
-
-4. [optional] Install terminator
+`sudo npm install --global yo bower grunt-cli generator-karma`<br/>
+`sudo npm install karma jasmine-core phantomjs-prebuilt karma-chrome-launcher karma-firefox-launcher --save-dev`<br/>
+`sudo apt-get install ruby-full ruby-dev`<br/>
+`sudo gem update --system`<br/>
+`sudo gem install compass`
+5. Clone repository
+<p>`mkdir ~/Development`<br/>
+`cd ~/Development`<br/>
+`git clone https://github.com/ding-qin/apricot.git`
+6. Run
+<p>`cd ~/Development/apricot`<br/>
+`grunt serve`
+<p> Run test
+<p>`grunt test`
+7. [optional] Install terminator
 <p>`sudo apt-get terminator`
-5. [optional] Install Atom text editor
+8. [optional] Install Atom text editor
 <p>`cd ~/Downloads`<br/>
 `wget https://github.com/atom/atom/releases/download/v1.7.4/atom-amd64.deb`<br/>
 `sudo dpkg --install atom-amd64.deb`
 <p>To launch atom editor, just type:
 <p>`atom`
-6. 
+You may also consider to install below packages via 'Packages -> Settings View -> Install Packages/Themes
+- atom-beautify
+- angularjs 
