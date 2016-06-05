@@ -18,14 +18,18 @@
 <p>`mkdir ~/Development`<br/>
 `cd ~/Development`<br/>
 `git clone https://github.com/ding-qin/apricot.git`
-6. Run
+6. Install Chrome browser. (It's required by unit test, otherwise you need to modify the karma.conf.js to use different browser)
+<p>`sudo aptitude install libappindicator1`<br/>
+Go to http://www.google.com/chrome to download deb file<br/>
+`sudo dpkg --install google-chrome-stable_current_amd64.deb`
+7. Run
 <p>`cd ~/Development/apricot`<br/>
 `grunt serve`
 <p> Run test
 <p>`grunt test`
-7. [optional] Install terminator
+8. [optional] Install terminator
 <p>`sudo apt-get terminator`
-8. [optional] Install Atom text editor
+9. [optional] Install Atom text editor
 <p>`cd ~/Downloads`<br/>
 `wget https://github.com/atom/atom/releases/download/v1.7.4/atom-amd64.deb`<br/>
 `sudo dpkg --install atom-amd64.deb`
@@ -34,7 +38,7 @@
 You may also consider to install below packages via 'Packages -> Settings View -> Install Packages/Themes
 a) atom-beautify
 b) angularjs 
-9. Display git branch in terminal
+10. Display git branch in terminal
 <p>`vi ~/.bashrc`<br/>
 uncomment this:
 <p>`#force_color_prompt=yes`
