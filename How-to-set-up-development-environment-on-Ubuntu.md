@@ -1,4 +1,6 @@
 1. Download Ubuntu iso from : http://www.ubuntu.com/download/desktop , and install it as per normal.
+<p> Memory: 2G<br/>
+Hard disk: 20G
 2. Install Git
 <p>`sudo apt-get install git`
 3. After installation of Ubuntu, log in and open terminal, type:
