@@ -30,7 +30,7 @@ Go to http://www.google.com/chrome to download deb file<br/>
 <p> Run test
 <p>`grunt test`
 8. [optional] Install terminator
-<p>`sudo apt-get terminator`
+<p>`sudo apt-get install terminator`
 9. [optional] Install Atom text editor
 <p>`cd ~/Downloads`<br/>
 `wget https://github.com/atom/atom/releases/download/v1.7.4/atom-amd64.deb`<br/>
